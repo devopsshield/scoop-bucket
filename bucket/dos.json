@@ -1,12 +1,12 @@
 {
-  "version": "6.0.268",
+  "version": "6.0.334",
   "description": "DevOps Shield compliance assessment and policy management CLI",
   "homepage": "https://www.devopsshield.com",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/devopsshield/devops-shield/releases/download/v6.0.268/dos-6.0.268-win-x64.zip",
-      "hash": "ddc16dedbf010a8898379775e05d272aa49390e76cc1318997ed0503e7967f7f"
+      "url": "https://github.com/devopsshield/devops-shield/releases/download/v6.0.334/dos-6.0.334-win-x64.zip",
+      "hash": "cd0566d74255f41933c85c15e541268391e2fba3c7f151b11bc26f4e12021e87"
     }
   },
   "bin": "dos.exe",
